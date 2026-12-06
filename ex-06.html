@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện tập tổng hợp - HTML, CSS &amp; JS</title>
+    <link rel="stylesheet" href="./ex-06.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Luyện tập tổng hợp</h1>
+        <p>Chọn chức năng từ 1 đến 10 hoặc chạy vòng lặp menu nhập từ bàn phím.</p>
+      </header>
+
+      <section class="toolbar">
+        <button id="runLoopBtn" class="btn btn-primary" type="button">
+          Chạy vòng lặp Menu (1 - 10)
+        </button>
+        <button id="clearOutputBtn" class="btn btn-secondary" type="button">
+          Xóa kết quả
+        </button>
+      </section>
+
+      <section class="menu-grid" aria-label="Danh sách 10 lựa chọn">
+        <button class="menu-item" data-choice="1" type="button">
+          <span class="choice-badge">1</span>
+          <span>Nhập tên người dùng</span>
+        </button>
+        <button class="menu-item" data-choice="2" type="button">
+          <span class="choice-badge">2</span>
+          <span>Nhập tuổi người dùng</span>
+        </button>
+        <button class="menu-item" data-choice="3" type="button">
+          <span class="choice-badge">3</span>
+          <span>In tên và tuổi</span>
+        </button>
+        <button class="menu-item" data-choice="4" type="button">
+          <span class="choice-badge">4</span>
+          <span>In bảng cửu chương</span>
+        </button>
+        <button class="menu-item" data-choice="5" type="button">
+          <span class="choice-badge">5</span>
+          <span>Kiểm tra số chẵn hay lẻ</span>
+        </button>
+        <button class="menu-item" data-choice="6" type="button">
+          <span class="choice-badge">6</span>
+          <span>Tính tổng từ 1 đến N</span>
+        </button>
+        <button class="menu-item" data-choice="7" type="button">
+          <span class="choice-badge">7</span>
+          <span>In các số trong dãy số</span>
+        </button>
+        <button class="menu-item" data-choice="8" type="button">
+          <span class="choice-badge">8</span>
+          <span>Kiểm tra số nguyên tố</span>
+        </button>
+        <button class="menu-item" data-choice="9" type="button">
+          <span class="choice-badge">9</span>
+          <span>In chuỗi đảo ngược</span>
+        </button>
+        <button class="menu-item menu-exit" data-choice="10" type="button">
+          <span class="choice-badge">10</span>
+          <span>Thoát khỏi chương trình</span>
+        </button>
+      </section>
+
+      <section class="output-panel">
+        <div class="output-header">
+          <h2>Kết quả thực thi</h2>
+          <span id="statusBadge" class="status-badge">Đang hoạt động</span>
+        </div>
+        <pre id="outputBox" class="output-box">Chưa có kết quả. Hãy chọn một chức năng từ 1 đến 10.</pre>
+      </section>
+    </main>
+
+    <script src="./ex-06.js"></script>
+  </body>
+</html>
